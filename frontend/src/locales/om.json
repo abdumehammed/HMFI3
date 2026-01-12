@@ -1,0 +1,13 @@
+{
+  "site": { "title": "HMFI3" },
+  "contact": {
+    "title": "Nu quunnamaa",
+    "name": "Maqaa",
+    "email": "Imeeli",
+    "message": "Ergaa",
+    "send": "Ergi",
+    "sending": "Ergaa erguu...",
+    "success": "Galatoomi — ergaan kee ergameera.",
+    "error": "Dogoggorri tokko mudate. Mee boodarra yaali."
+  }
+}
