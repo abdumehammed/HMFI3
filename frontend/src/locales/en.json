@@ -1,0 +1,13 @@
+{
+  "site": { "title": "HMFI3" },
+  "contact": {
+    "title": "Contact Us",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send",
+    "sending": "Sending...",
+    "success": "Thank you — your message has been sent.",
+    "error": "There was an error sending your message. Please try again later."
+  }
+}

@@ -1,0 +1,12 @@
+/* main.scss
+   Replace the import path below with the path to your original SCSS entry file
+   from your repo (example: ../../path/to/original/main.scss) AFTER you extract the zip.
+*/
+@import "../../path/to/your/original.scss";
+
+/* minimal fallback styles */
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+.app-container { padding: 1rem; max-width: 900px; margin: 0 auto; }
+.contact-section { margin-top: 1rem; }
+.contact-section label { display:block; margin-bottom:0.5rem; }
+.contact-section input, .contact-section textarea { width:100%; padding:0.5rem; margin-top:0.25rem; }
